@@ -22,14 +22,14 @@ Each player begins their turn by motoring to their next location. If their boat 
 - Pike: Medium Wake
 - Ahi: Long Wake
 - Marlin: Short Wake
-- Dog Fish: Heading against the current, remain where you are. 
+- Dog Fish: Strong currents in these waters are creating whirlpools. Spin the compass and orient your boat in the new direction.
 
 **Crossing Another Boat's Wake**
 
 From time to time you may find your path intersecting another boat's wake. Can you cross it, or will things turn dicey? 
 - Pike: You cannot cross, the wake is too dangerous.
 - Ahi: You jump across like The Fonz over a shark!
-- Marlin: You struggle across but a fish bounces out of your boat in the choppy water.
+- Marlin: You struggle across but a catch token bounces out of your boat in the choppy water.
 - Dog Fish: Capsize / Back to Start Dock
 
 ## Challenge Tiles
@@ -37,7 +37,7 @@ At the start of play, the ocean (playing surface) must be seeded randomly with a
 
 **Catch Tile**
 15/29 Odds
-- Pike: Catch a fish and keep on fishing, there is a 3 fish limit in these waters. You may pass at any time.
+- Pike: Catch a fish and keep on fishing, there is a 3 fish limit in these waters. You may end your turn at any time.
 - Ahi: You catch a fish but have depleted this fishing hole.
 - Marlin: Dang! The fish aren't biting. End your turn.
 - Dog Fish: Your net has become tangled in your propeller! End your turn, and skip your next turn. 
