@@ -1,0 +1,1 @@
+With the exception of the game rules which can either be printed on 3x5 cards, or download in PDF format, everything needed to play Benchy Adventure is 3D printable. We recommend you check back here from time to time as we do make improvements to gameplay and plan to create additions to keep the game fresh over time. 
