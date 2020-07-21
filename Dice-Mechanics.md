@@ -26,28 +26,39 @@ Each player begins their turn by motoring to their next location. If their boat 
 ## Challenge Tiles
 
 **Catch Tile**
+15/30 Odds
 - Pike: Catch a fish and keep on fishing, there is a 3 fish limit in these waters. You may pass at any time.
 - Ahi: Catch a fish and deplete the fishing hole.
 - Marlin: Dang! The fish aren't biting; end your turn.
 - Dog Fish: Your net becomes tangled in your propeller; end your turn, and skip your next turn. 
 
-**Pirate Token**
+**Shark Tile**
+5/30 Odds
 - Pike:  
 - Ahi:  
 - Marlin: Lose a turn
 - Dog Fish: Plundered / Back to Start Dock
 
-**Kraken Token**
-- Pike: The Kraken overcomes you and takes a fish token. 
-- Ahi: 
+**Pirate Token**
+5/30 Odds
+- Pike:  
+- Ahi:  
 - Marlin: Lose a turn
-- Dog Fish: The Kraken knocks a hole in your hull, quick, call the repair boat!
+- Dog Fish: Plundered / Back to Start Dock
 
 **Storm Token**
+3/30 Odds
 - Pike: You weather the storm but lose a fish token.
 - Ahi:  Your crew performs heroically, and the storm gave you a boost in speed, grab an additional medium wake tile.
 - Marlin: You weather the storm and a fish token falls into your boat!
 - Dog Fish: Your rudder comes loose, call the repair boat. 
+
+**Kraken Token**
+2/30 Odds
+- Pike: The Kraken overcomes you and takes a fish token. 
+- Ahi: 
+- Marlin: Lose a turn
+- Dog Fish: The Kraken knocks a hole in your hull, quick, call the repair boat!
 
 **Crossing Another Player's Wake**
 - Pike: You cannot cross, the wake is too dangerous.
