@@ -61,11 +61,11 @@ At the start of play, the ocean (playing surface) must be seeded randomly with a
 - Pike: You weather the storm but lose a fish token.
 - Ahi:  Your crew performs heroically, and the storm gave you a boost in speed, grab an additional medium wake tile.
 - Marlin: You weather the storm and a fish token falls into your boat!
-- Dog Fish: Your rudder comes loose, call the repair boat. 
+- Dog Fish: Your rudder comes loose, call the repair vessel. 
 
 **Kraken Token**
 2/29 Odds
 - Pike: The Kraken overcomes you and takes a fish token. 
 - Ahi: 
 - Marlin: Lose a turn
-- Dog Fish: The Kraken knocks a hole in your hull, quick, call the repair boat!
+- Dog Fish: The Kraken knocks a hole in your hull, quick, call the repair vessel!
