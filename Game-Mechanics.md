@@ -23,6 +23,13 @@ Each player begins their turn by motoring to their next location. If their boat 
 - Marlin: Short Wake
 - Dog Fish: Heading against the current, remain where you are. 
 
+**Crossing Another Player's Wake**
+From time to time you may find your path intersecting another boat's wake. Can you cross it, or will things turn dicey? 
+- Pike: You cannot cross, the wake is too dangerous.
+- Ahi: You jump across like The Fonz over a shark!
+- Marlin: You struggle across but a fish bounces out of your boat in the choppy water.
+- Dog Fish: Capsize / Back to Start Dock
+
 ## Challenge Tiles
 At the start of play, the ocean (playing surface) must be seeded randomly with at least 10 challenge tiles, but as many as all 29 may be used. 
 
@@ -60,9 +67,3 @@ At the start of play, the ocean (playing surface) must be seeded randomly with a
 - Ahi: 
 - Marlin: Lose a turn
 - Dog Fish: The Kraken knocks a hole in your hull, quick, call the repair boat!
-
-**Crossing Another Player's Wake**
-- Pike: You cannot cross, the wake is too dangerous.
-- Ahi: You jump across like The Fonz over a shark!
-- Marlin: You struggle across but a fish bounces out of your boat in the choppy water.
-- Dog Fish: Capsize / Back to Start Dock
