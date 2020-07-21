@@ -4,7 +4,7 @@
 - Both Lettered - 6/36 = 16.66%
 - Same Letter - 3/36 = 8.33%
 
-'Note: Things like elephant's foot having more bottom/top layers than perimeters will impact these odds.'
+`Note: Things like elephant's foot having more bottom/top layers than perimeters will impact these odds.`
 
 When do you roll? 
 
