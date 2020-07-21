@@ -23,7 +23,7 @@ Each player begins their turn by motoring to their next location. If their boat 
 - Marlin: Short Wake
 - Dog Fish: Heading against the current, remain where you are. 
 
-**Crossing Another Player's Wake**
+**Crossing Another Boat's Wake**
 From time to time you may find your path intersecting another boat's wake. Can you cross it, or will things turn dicey? 
 - Pike: You cannot cross, the wake is too dangerous.
 - Ahi: You jump across like The Fonz over a shark!
