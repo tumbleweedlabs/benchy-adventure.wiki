@@ -19,34 +19,34 @@
 - Pike: Medium Wake
 - Ahi: Long Wake
 - Marlin: Short Wake
-- Dog Fish: Engine trouble / Lose turn (Example: Y, Y)
+- Dog Fish: Engine trouble / Lose turn
 
 **Catch Token** 
-- 50% - Catch a fish and keep on fishing
-- 25% - Catch a fish and deplete the fishing hole
-- 16.66% - Dang! The fish aren't biting; end your turn
-- 8.33% - Capsize / Back to Start Dock
+- Pike: Catch a fish and keep on fishing
+- Ahi: Catch a fish and deplete the fishing hole
+- Marlin: Dang! The fish aren't biting; end your turn
+- Dog Fish: Capsize / Back to Start Dock
 
 **Pirate Token**
-- 50% - 
-- 25% - 
-- 16.66% - Lose a turn
-- 8.33% - Plundered / Back to Start Dock
+- Pike:  
+- Ahi:  
+- Marlin: Lose a turn
+- Dog Fish: Plundered / Back to Start Dock
 
 **Kraken Token**
-50% - 
-25% - 
-16.66% - Lose a turn
-8.33% - Shipwreck / Back to Start Dock
+- Pike: 
+- Ahi: 
+- Marlin: Lose a turn
+- Dog Fish: Shipwreck / Back to Start Dock
 
 **Typhoon Token**
-- 50% - 
-- 25% - 
-- 16.66% - Lose a turn
-- 8.33% - Capsize / Back to Start Dock
+- Pike:  
+- Ahi:  
+- Marlin: Lose a turn
+- Dog Fish: Capsize / Back to Start Dock
 
 **Crossing Another Player's Wake**
-- 50% - You cannot cross, the wake is too dangerous.
-- 25% - You jump across like The Fonz over a shark!
-- 16.66% - You struggle across but a fish bounces out of your boat in the choppy water.
-- 8.33% - Capsize / Back to Start Dock
+- Pike: You cannot cross, the wake is too dangerous.
+- Ahi: You jump across like The Fonz over a shark!
+- Marlin: You struggle across but a fish bounces out of your boat in the choppy water.
+- Dog Fish: Capsize / Back to Start Dock
