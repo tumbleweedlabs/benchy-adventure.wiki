@@ -7,3 +7,11 @@ Component | Qty Required
 Long Wake Tile | 12
 Medium Wake Tile | 12
 Short Wake Tile | 12
+Catch Tile | 15
+Shark Tile | 5
+Storm Tile | 4
+Pirate Tile | 3
+Kraken Tile | 2
+Calibration Cube | 2
+Catch Token | 128
+Reputation Token | 40
