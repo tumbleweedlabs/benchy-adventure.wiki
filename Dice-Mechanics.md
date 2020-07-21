@@ -24,37 +24,38 @@ Each player begins their turn by motoring to their next location. If their boat 
 - Dog Fish: Heading against the current, remain where you are. 
 
 ## Challenge Tiles
+At the start of play, the ocean (playing surface) must be seeded randomly with at least 10 challenge tiles, but as many as all 29 may be used. 
 
 **Catch Tile**
-15/30 Odds
+15/29 Odds
 - Pike: Catch a fish and keep on fishing, there is a 3 fish limit in these waters. You may pass at any time.
-- Ahi: Catch a fish and deplete the fishing hole.
-- Marlin: Dang! The fish aren't biting; end your turn.
-- Dog Fish: Your net becomes tangled in your propeller; end your turn, and skip your next turn. 
+- Ahi: You catch a fish but have depleted this fishing hole.
+- Marlin: Dang! The fish aren't biting. End your turn.
+- Dog Fish: Your net has become tangled in your propeller! End your turn, and skip your next turn. 
 
 **Shark Tile**
-5/30 Odds
-- Pike:  
-- Ahi:  
-- Marlin: Lose a turn
-- Dog Fish: Plundered / Back to Start Dock
+5/29 Odds
+- Pike: You'll show them! You catch a shark and gain a catch token.
+- Ahi:  You outrun the sharks this time. End your turn.
+- Marlin: The sharks overwhelm you and steal a catch token.
+- Dog Fish: Your anchor gets snagged on the bottom. End your turn, and skip your next turn. 
 
 **Pirate Token**
-5/30 Odds
-- Pike:  
-- Ahi:  
+4/29 Odds
+- Pike: 
+- Ahi: 
 - Marlin: Lose a turn
 - Dog Fish: Plundered / Back to Start Dock
 
 **Storm Token**
-3/30 Odds
+3/29 Odds
 - Pike: You weather the storm but lose a fish token.
 - Ahi:  Your crew performs heroically, and the storm gave you a boost in speed, grab an additional medium wake tile.
 - Marlin: You weather the storm and a fish token falls into your boat!
 - Dog Fish: Your rudder comes loose, call the repair boat. 
 
 **Kraken Token**
-2/30 Odds
+2/29 Odds
 - Pike: The Kraken overcomes you and takes a fish token. 
 - Ahi: 
 - Marlin: Lose a turn
