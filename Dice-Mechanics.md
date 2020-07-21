@@ -1,4 +1,4 @@
-## Possible dice combinations
+## Possible Dice Combinations
 - One Lettered One Blank - 18/36 = 50%
 - Both Blank - 9/36 = 25%
 - Both Lettered - 6/36 = 16.66%
@@ -6,7 +6,7 @@
 
 `Note: Things like elephant's foot having more bottom/top layers than perimeters will impact these odds.`
 
-## When do you roll? 
+## When To Roll 
 
 **Motoring**
 - 50% - Medium Wake (Example: X, Blank)
