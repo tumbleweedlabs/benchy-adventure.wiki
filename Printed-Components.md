@@ -10,9 +10,9 @@ Short Wake Tile | 12 | Catch Token | 128
 Catch Tile | 15 | Calibration Cube | 2
 Shark Tile | 5 | Kraken Tile | 2
 Storm Tile | 4 | Pirate Tile | 3
+Repair Boat | 2 |
 
-
-
-
-
-
+## Optional Accessories
+Component | Component | Component | Component
+------------ | ------------- | ------------- | -------------
+Smoke Stack | Flag | Pirate Flag | Treasure Chest
