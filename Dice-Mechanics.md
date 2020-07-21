@@ -1,4 +1,5 @@
 ## Possible Dice Combinations
+
 **Combination Identifiers**
 - Pike: One Lettered, One Blank (X/Blank, Y/Blank, Z/Blank)
 - Ahi: Both Blank (Blank/Blank)
@@ -13,13 +14,16 @@
 
 ###### Important: Things like elephant's foot, or having more bottom/top layers than perimeters will impact these odds. For best gameplay experience, follow the directions given in the [printing instructions](#) area.
 
-## When To Roll 
+## How To Move
 
 **Motoring**
+Each player begins their turn by motoring to their next location. If their wake crosses paths with one or more challenge tiles, they complete those challenges during this turn. 
 - Pike: Medium Wake
 - Ahi: Long Wake
 - Marlin: Short Wake
 - Dog Fish: Heading against the current, remain where you are. 
+
+## Challenge Tiles
 
 **Catch Token** 
 - Pike: Catch a fish and keep on fishing
