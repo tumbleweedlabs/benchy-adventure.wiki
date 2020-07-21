@@ -19,7 +19,7 @@
 - Pike: Medium Wake
 - Ahi: Long Wake
 - Marlin: Short Wake
-- Dog Fish: Engine trouble / Lose turn
+- Dog Fish: Heading against the current, remain where you are. 
 
 **Catch Token** 
 - Pike: Catch a fish and keep on fishing
@@ -34,16 +34,16 @@
 - Dog Fish: Plundered / Back to Start Dock
 
 **Kraken Token**
-- Pike: 
+- Pike: The Kraken overcomes you and takes a fish token. 
 - Ahi: 
 - Marlin: Lose a turn
-- Dog Fish: Shipwreck / Back to Start Dock
+- Dog Fish: The Kraken knocks a hole in your hull, quick, call the repair boat!
 
-**Typhoon Token**
-- Pike:  
-- Ahi:  
-- Marlin: Lose a turn
-- Dog Fish: Capsize / Back to Start Dock
+**Storm Token**
+- Pike: You weather the storm but lose a fish token.
+- Ahi:  Your crew performs heroically, and the storm gave you a boost in speed, grab an additional medium wake tile.
+- Marlin: You weather the storm and a fish token falls into your boat!
+- Dog Fish: Your rudder comes loose, call the repair boat. 
 
 **Crossing Another Player's Wake**
 - Pike: You cannot cross, the wake is too dangerous.
