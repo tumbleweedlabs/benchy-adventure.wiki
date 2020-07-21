@@ -11,7 +11,7 @@
 - Marlin: 6/36 = 16.66%
 - Dog Fish: 3/36 = 8.33%
 
-`Important: Things like elephant's foot having more bottom/top layers than perimeters will impact these odds. For best gameplay follow direction given in the [printing instructions](#) area.`
+###### Important: Things like elephant's foot having more bottom/top layers than perimeters will impact these odds. For best gameplay follow direction given in the [printing instructions](#) area.
 
 ## When To Roll 
 
