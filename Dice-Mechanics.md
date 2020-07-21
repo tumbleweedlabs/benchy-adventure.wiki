@@ -17,7 +17,7 @@
 ## How To Move
 
 **Motoring**
-Each player begins their turn by motoring to their next location. If their wake crosses paths with one or more challenge tiles, they complete those challenges during this turn. 
+Each player begins their turn by motoring to their next location. If their boat touches, or wake crosses through one or more challenge tiles, they complete those challenges during this turn. 
 - Pike: Medium Wake
 - Ahi: Long Wake
 - Marlin: Short Wake
@@ -25,11 +25,11 @@ Each player begins their turn by motoring to their next location. If their wake 
 
 ## Challenge Tiles
 
-**Catch Token** 
-- Pike: Catch a fish and keep on fishing
-- Ahi: Catch a fish and deplete the fishing hole
-- Marlin: Dang! The fish aren't biting; end your turn
-- Dog Fish: Capsize / Back to Start Dock
+**Catch Tile**
+- Pike: Catch a fish and keep on fishing, there is a 3 fish limit in these waters. You may pass at any time.
+- Ahi: Catch a fish and deplete the fishing hole.
+- Marlin: Dang! The fish aren't biting; end your turn.
+- Dog Fish: Your net becomes tangled in your propeller; end your turn, and skip your next turn. 
 
 **Pirate Token**
 - Pike:  
