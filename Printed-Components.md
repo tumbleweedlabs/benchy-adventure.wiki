@@ -15,4 +15,4 @@ Repair Vessel | 1 | Compass | 1
 ## Optional Accessories
 Component | Component | Component | Component
 ------------ | ------------- | ------------- | -------------
-Smoke Stack | Flag | Pirate Flag | Treasure Chest
+Chimney Smoke | Flag | Pirate Flag | Treasure Chest
