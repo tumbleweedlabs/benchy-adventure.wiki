@@ -1,24 +1,31 @@
 ## Possible Dice Combinations
-- One Lettered One Blank - 18/36 = 50%
-- Both Blank - 9/36 = 25%
-- Both Lettered - 6/36 = 16.66%
-- Same Letter - 3/36 = 8.33%
+**Combination Identifiers**
+- Pike: One Lettered, One Blank (X/Blank, Y/Blank, Z/Blank)
+- Ahi: Both Blank (Blank/Blank)
+- Marlin: Both Lettered (X/Z, Y/X, Z/Y) 
+- Dog Fish: Same Letter ( X/X, Y/Y, Z/Z)
 
-`Note: Things like elephant's foot having more bottom/top layers than perimeters will impact these odds.`
+**Dice Odds**
+- Pike: 18/36 = 50%
+- Ahi: 9/36 = 25%
+- Marlin: 6/36 = 16.66%
+- Dog Fish: 3/36 = 8.33%
+
+`Important: Things like elephant's foot having more bottom/top layers than perimeters will impact these odds. For best gameplay follow direction given in the [printing instructions](#) area.`
 
 ## When To Roll 
 
 **Motoring**
-- 50% - Medium Wake (Example: X, Blank)
-- 25% - Long Wake (Example: Blank, Blank) 
-- 16.66% - Short Wake (Example: X, Y)
-- 8.33% - Engine trouble / Lose turn (Example: Y, Y)
+- Pike: Medium Wake
+- Ahi: Long Wake
+- Marlin: Short Wake
+- Dog Fish: Engine trouble / Lose turn (Example: Y, Y)
 
 **Catch Token** 
-50% - Catch a fish and keep on fishing
-25% - Catch a fish and deplete the fishing hole
-16.66% - Fish not biting, Lose a turn
-8.33% - Capsize / Back to Start Dock
+- 50% - Catch a fish and keep on fishing
+- 25% - Catch a fish and deplete the fishing hole
+- 16.66% - Dang! The fish aren't biting; end your turn
+- 8.33% - Capsize / Back to Start Dock
 
 **Pirate Token**
 - 50% - 
