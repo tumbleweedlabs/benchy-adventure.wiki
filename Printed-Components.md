@@ -16,3 +16,4 @@ Repair Vessel | 1 | Compass | 1
 Component | Component | Component | Component
 ------------ | ------------- | ------------- | -------------
 Chimney Smoke | Flag | Pirate Flag | Treasure Chest
+Dice Cup |
