@@ -1,6 +1,6 @@
 # Welcome to Benchy Adventure! 
 
-**Benchy Adventure is the jolly 3D printed adventure game. But be careful—making it back to port in one piece just might be a torture test!**
+Benchy Adventure is a jolly 3D printed adventure game. But making it back to port in one piece just might be a torture test!
 
 ![Benchy Fleet](https://github.com/tumbleweedlabs/benchy-adventure/blob/master/docs/images/benchy-fleet.jpg)
 
