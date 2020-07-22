@@ -1,3 +1,58 @@
+## Intro / Overview
+Catch the most fish while racing your friends and avoiding hazards.
+
+## Pieces
+* A Benchy For Every Player
+* One each, Long, Medium and Small Wakes for Every Player
+* 2 XYZ Cubes, (Odds are based on our design)
+* 2 Docks
+* XX Fish Tokens
+* XX ____ Tokens
+* XX Catch Tiles
+* XX Pirate Tiles
+* XX Kraken Tiles
+* XX Shark Tiles
+* XX Typhoon Tiles
+* 2 Repair Tugs
+* More...
+* Expand gameplay by printing additional pieces
+
+## Objective
+To have the most fish after everyone reaches port.
+
+## Number of Players
+2-999. 
+
+## Game Setup
+Choose a play surface and set a dock on either side. Put all the players Benchy's at one dock, and put one repair tug at each dock. 
+
+Turn all the challenge tiles upside down and mix them up. Distribute them evenly between the two docks, roughly Y distance from the center line. 
+
+If you printed extra obstacles, distribute those as well. 
+
+## Gameplay
+On a players turn they first roll the dice and select a short, medium or long wake depending on the roll. Player rotates their benchy and places the wake in front of it at their desired angle. Player then moves their benchy to the other side of the wake. LEAVE THE WAKE PIECE ON THE BOARD (except where speed limits exist on your first roll from port). 
+
+If the Benchy or its wake touch a Challenge Tile during the movement, that tile is flipped over. The player resolves the challenge with another dice roll and the consequences of the challenge are carried out immediately. 
+
+If the Benchy or its wake cross another Players wake, the moving player will roll the dice to resolve movement. 
+
+If the Benchy runs into another Player, both players must call a repair tug. 
+
+Play then moves on to the next player. 
+
+## Earning Fish Tokens
+Players can earn and lose fish tokens by resolving challenge tiles. Also, the first player to arrive at dock receives XX fish tokens. 
+
+## Earning ____ Tokens
+Space for another token to be added. 
+
+## Disaster at Sea
+Sometimes you may end your turn with crippled Benchy. In this situation on your next turn you must call the repair tug from the nearest port. The repair tug is fast, using 2 Long wakes to per turn, and does not leave a wake of its own. 
+
+## Ending the Game
+The game is over when half+1 of the players reach the dock. At that point everybody's fish and ___ tokens are counted, with fish at dock being worth 2 points and fish at sea worth 1 point. ____ tokens are worth X. Winner is the player with the most points. 
+
 ## Possible Dice Combinations
 
 **Combination Identifiers**
