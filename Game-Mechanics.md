@@ -18,7 +18,7 @@ Catch the most fish while racing your friends and avoiding hazards.
 * Expand gameplay by printing additional pieces
 
 ## Objective
-To have the most fish after everyone reaches port.
+To have the most points at the end of the game. 
 
 ## Number of Players
 2-999. 
