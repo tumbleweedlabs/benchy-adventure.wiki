@@ -42,16 +42,16 @@ If the Benchy runs into another Player, both players must call a repair tug.
 Play then moves on to the next player. 
 
 ## Earning Fish Tokens
-Players can earn and lose fish tokens by resolving challenge tiles. Also, the first player to arrive at dock receives XX fish tokens. 
+Players can earn and lose fish tokens by resolving challenge tiles. 
 
 ## Earning Rep Tokens
-Space for more mechanics. 
+Rarer. Players can earn and lose rep tokens by resolving challenge tiles. Also, the first player to dock receives XX rep tokens. 
 
 ## Disaster at Sea
 Sometimes you may end your turn with crippled Benchy. In this situation on your next turn you must call the repair tug from the nearest port. The repair tug is fast, using 2 Long wakes to per turn, and does not leave a wake of its own. 
 
 ## Ending the Game
-The game is over when half+1 of the players reach the dock. At that point everybody's fish and rep tokens are counted, with fish at dock being worth 2 points and fish at sea worth 1 point. Rep tokens are worth X. Winner is the player with the most points. 
+The game is over when half+1 of the players reach the dock. At that point everybody's fish and rep tokens are counted, with fish at dock being worth 10 points and fish at sea worth 5 point. Rep tokens are worth 20. Winner is the player with the most points. 
 
 ## Possible Dice Combinations
 
