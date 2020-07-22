@@ -1,21 +1,25 @@
 ## Intro / Overview
 Catch the most fish while racing your friends and avoiding hazards.
 
-## Pieces
-* A Benchy For Every Player
-* One each, Long, Medium and Small Wakes for Every Player
-* 2 XYZ Cubes, (Odds are based on our design)
-* 2 Ports (Docks)
-* XX Fish Tokens
-* XX Rep Tokens
-* XX Catch Tiles
-* XX Pirate Tiles
-* XX Kraken Tiles
-* XX Shark Tiles
-* XX Typhoon Tiles
-* 2 Repair Tugs
-* More...
-* Expand gameplay by printing additional pieces
+## Game Pieces Explained
+
+Game Piece | Description
+------------ | -------------
+One Benchy for every player | This is your game character
+(1) Long and Small Wake Tiles for every player | Used to determine moves
+(2) Medium Wake Tiles for every player | Used to determine moves
+(2) XYZ Cubes, (Odds are based on [this design](#) | Rolls determine much of the games outcome
+(2) Ports (Docks) | The game starts at Home Port and finishes at Destination Port
+(XX) Fish Tokens | Collected by players to determine their catch
+(XX) Rep Tokens | Collected by players to increase their reputation
+(XX) Catch Tiles | Player goes fishing when encountered
+(XX) Shark Tiles | Player tries to fend off sharks when encountered (easy)
+(XX) Pirate Tiles | Player battles pirates when encountered (medium)
+(XX) Storm Tiles | Player attempts to weather a storm when encountered (hard)
+(XX) Kraken Tiles | Player musters courage to defeat The Kraken when encountered (hardest)
+(2??) Repair Tugs | Needed to repair damage to your boat
+More... | TBD
+Expand gameplay by printing additional pieces | TBD
 
 ## Objective
 To have the most points at the end of the game. 
