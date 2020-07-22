@@ -1,4 +1,9 @@
-# Welcome to the Benchy Adventure wiki! 
+# Welcome to Benchy Adventure! 
+
+**The jolly 3D printed adventure game.**
+
+Making it back to port in one piece just might be a torture test.
+
 
 ![Benchy Fleet](https://github.com/tumbleweedlabs/benchy-adventure/blob/master/docs/images/benchy-fleet.jpg)
 
