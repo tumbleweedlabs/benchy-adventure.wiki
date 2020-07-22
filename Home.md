@@ -1,6 +1,7 @@
 # Benchy Adventure
 
-Welcome aboard! Benchy Adventure is a jolly 3D-printed adventure game where players compete to catch fish, earn reputation, and race from port to port. Hit the high seas and show 'em what you're made of! But be careful, making it back to port in one piece might just be a torture test!
+## Welcome aboard! 
+Benchy Adventure is a jolly 3D-printed adventure game where players compete to catch fish, earn reputation, and race from port to port. Hit the high seas and show 'em what you're made of! But be careful, making it back to port in one piece might just be a torture test!
 
 ![Benchy Fleet](https://github.com/tumbleweedlabs/benchy-adventure/blob/master/docs/images/benchy-fleet.jpg)
 
