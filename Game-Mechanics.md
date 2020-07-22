@@ -47,14 +47,7 @@ Players can earn and lose fish tokens by resolving challenge tiles.
 ## Earning Rep Tokens
 Rarer. Players can earn and lose rep tokens by resolving challenge tiles. Also, the first player to dock receives XX rep tokens. 
 
-## Disaster at Sea
-Sometimes you may end your turn with crippled Benchy. In this situation on your next turn you must call the repair tug from the nearest port. The repair tug is fast, using 2 Long wakes to per turn, and does not leave a wake of its own. 
-
-## Ending the Game
-The game is over when half+1 of the players reach the dock. At that point everybody's fish and rep tokens are counted, with fish at dock being worth 10 points and fish at sea worth 5 point. Rep tokens are worth 20. Winner is the player with the most points. 
-
-## Possible Dice Combinations
-
+## Dice Rolls
 **Combination Identifiers**
 - Pike: One Lettered, One Blank (X/Blank, Y/Blank, Z/Blank)
 - Ahi: Both Blank (Blank/Blank)
@@ -88,39 +81,38 @@ From time to time you may find your path intersecting another boat's wake. Can y
 - Dog Fish: Capsize / Back to Start Dock
 
 ## Challenge Tiles
-At the start of play, the ocean (playing surface) must be seeded randomly with at least 10 challenge tiles, but as many as all 29 may be used. 
-
 **Catch Tile**
-15/29 Odds
 - Pike: Catch a fish and keep on fishing, there is a 3 fish limit in these waters. You may end your turn at any time.
 - Ahi: You catch a fish but have depleted this fishing hole.
 - Marlin: Dang! The fish aren't biting. End your turn.
 - Dog Fish: Your net has become tangled in your propeller! End your turn, and skip your next turn. 
 
 **Shark Tile**
-5/29 Odds
 - Pike: You'll show them! You catch a shark and gain a catch token.
 - Ahi:  You outrun the sharks this time. End your turn.
 - Marlin: The sharks overwhelm you and steal a catch token.
 - Dog Fish: Your anchor gets snagged on the bottom. End your turn, and skip your next turn. 
 
-**Pirate Token**
-4/29 Odds
+**Pirate Tile**
 - Pike: 
 - Ahi: 
 - Marlin: Lose a turn
 - Dog Fish: Plundered / Back to Start Dock
 
 **Storm Token**
-3/29 Odds
 - Pike: You weather the storm but lose a fish token.
 - Ahi:  Your crew performs heroically, and the storm gave you a boost in speed, grab an additional medium wake tile.
 - Marlin: You weather the storm and a fish token falls into your boat!
 - Dog Fish: Your rudder comes loose, call the repair vessel. 
 
 **Kraken Token**
-2/29 Odds
 - Pike: The Kraken overcomes you and takes a fish token. 
 - Ahi: 
 - Marlin: Lose a turn
 - Dog Fish: The Kraken knocks a hole in your hull, quick, call the repair vessel!
+
+## Disaster at Sea
+Sometimes you may end your turn with crippled Benchy. In this situation on your next turn you must call the repair tug from the nearest port. The repair tug is fast, using 2 Long wakes to per turn, and does not leave a wake of its own. 
+
+## Ending the Game
+The game is over when half+1 of the players reach the dock. At that point everybody's fish and rep tokens are counted, with fish at dock being worth 10 points and fish at sea worth 5 point. Rep tokens are worth 20. Winner is the player with the most points. 
