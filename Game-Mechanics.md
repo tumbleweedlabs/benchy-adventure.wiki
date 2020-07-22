@@ -5,7 +5,7 @@ Catch the most fish while racing your friends and avoiding hazards.
 * A Benchy For Every Player
 * One each, Long, Medium and Small Wakes for Every Player
 * 2 XYZ Cubes, (Odds are based on our design)
-* 2 Docks
+* 2 Ports (Docks)
 * XX Fish Tokens
 * XX Rep Tokens
 * XX Catch Tiles
