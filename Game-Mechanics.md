@@ -21,7 +21,7 @@ Catch the most fish while racing your friends and avoiding hazards.
 To have the most points at the end of the game. 
 
 ## Number of Players
-2-999. 
+2-8. 
 
 ## Game Setup
 Choose a play surface and set a dock on either side. Put all the players Benchy's at one dock, and put one repair tug at each dock. 
