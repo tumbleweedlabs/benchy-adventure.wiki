@@ -7,7 +7,7 @@ Catch the most fish while racing your friends and avoiding hazards.
 * 2 XYZ Cubes, (Odds are based on our design)
 * 2 Docks
 * XX Fish Tokens
-* XX ____ Tokens
+* XX Rep Tokens
 * XX Catch Tiles
 * XX Pirate Tiles
 * XX Kraken Tiles
@@ -44,14 +44,14 @@ Play then moves on to the next player.
 ## Earning Fish Tokens
 Players can earn and lose fish tokens by resolving challenge tiles. Also, the first player to arrive at dock receives XX fish tokens. 
 
-## Earning ____ Tokens
-Space for another token to be added. 
+## Earning Rep Tokens
+Space for more mechanics. 
 
 ## Disaster at Sea
 Sometimes you may end your turn with crippled Benchy. In this situation on your next turn you must call the repair tug from the nearest port. The repair tug is fast, using 2 Long wakes to per turn, and does not leave a wake of its own. 
 
 ## Ending the Game
-The game is over when half+1 of the players reach the dock. At that point everybody's fish and ___ tokens are counted, with fish at dock being worth 2 points and fish at sea worth 1 point. ____ tokens are worth X. Winner is the player with the most points. 
+The game is over when half+1 of the players reach the dock. At that point everybody's fish and rep tokens are counted, with fish at dock being worth 2 points and fish at sea worth 1 point. Rep tokens are worth X. Winner is the player with the most points. 
 
 ## Possible Dice Combinations
 
