@@ -5,7 +5,7 @@ Catch the most fish while racing your friends and avoiding hazards.
 
 Game Piece | Description
 ------------ | -------------
-One Benchy for every player | This is your game character
+One Benchy for every player | This is your character, personalize!
 (1) Long and Small Wake Tiles for every player | Used to determine moves
 (2) Medium Wake Tiles for every player | Used to determine moves
 (2) XYZ Cubes, (Odds are based on [this design](#) | Rolls determine much of the games outcome
