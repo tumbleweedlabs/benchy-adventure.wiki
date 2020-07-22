@@ -1,3 +1,3 @@
-- [] Begin to collect STL/STEP files into repository
-- [] Determine actual dice odds (document print settings)
-- [] Set up printing instructions area
+- [ ] Begin to collect STL/STEP files into repository
+- [ ] Determine actual dice odds (document print settings)
+- [ ] Set up printing instructions area
